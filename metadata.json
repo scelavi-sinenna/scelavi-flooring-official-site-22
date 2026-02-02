@@ -1,0 +1,7 @@
+{
+  "name": "SCELAVI Flooring Official Site",
+  "description": "High-end vinyl flooring manufacturer's official website featuring premium design and industrial excellence.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
